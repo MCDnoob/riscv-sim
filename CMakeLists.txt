@@ -35,5 +35,3 @@ include_directories(
 #set(CMAKE_C_FLAGS "${CMAKE_C_FLAGS} -O3")
 target_link_libraries(riscv_sim PRIVATE pthread SDL2)
 endif()
-
-
