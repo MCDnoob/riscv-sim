@@ -1,0 +1,8 @@
+{
+    "files.associations": {
+        "stdio.h": "c",
+        "instr_test.h": "c",
+        "plat.h": "c",
+        "string.h": "c"
+    }
+}
