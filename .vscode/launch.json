@@ -9,7 +9,9 @@
             "type": "cppdbg",
             "request": "launch",
             "program": "${workspaceFolder}/build/riscv_sim",
-            "args": ["-u"],
+            "args": [
+                "-u"
+            ],
             "stopAtEntry": false,
             "cwd": "${workspaceFolder}/../../test",
             "environment": [],
@@ -33,12 +35,13 @@
             "type": "cppvsdbg",
             "request": "launch",
             "program": "${workspaceFolder}/build/Debug/riscv_sim.exe",
-            "args": ["-u"],
+            "args": [
+                "-u"
+            ],
             "stopAtEntry": false,
-            "cwd": "${workspaceFolder}/../../test",
+            "cwd": "${workspaceFolder}/test",
             "environment": [],
             "console": "integratedTerminal"
         }
-
     ]
 }
