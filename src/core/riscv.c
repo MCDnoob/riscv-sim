@@ -38,3 +38,19 @@ void riscv_load_bin(riscv_t *core, const char *file_name)
 
     fclose(file);
 }
+
+void riscv_reset(riscv_t *core)
+{
+    core->pc = 0;
+    core->instr.raw = 0;
+    memset(core->regs, 0, sizeof(core->regs));
+}
+
+riscv_word_t riscv_mem_read(riscv_t *core, riscv_word_t addr, uint8_t *val, int width)
+{
+    return 0;
+}
+
+void riscv_continue(riscv_t *core, int forever)
+{
+}
