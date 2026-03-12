@@ -33,7 +33,7 @@ void riscv_load_bin(riscv_t *core, const char *file);
 void riscv_reset(riscv_t *core);
 // 读取内存
 riscv_word_t riscv_mem_read(riscv_t *core, riscv_word_t addr, uint8_t *val, int width);
-// cpu运行
+// cpu运行,forever=1:不断地运行，0:运行一次
 void riscv_continue(riscv_t *core, int forever);
 
 #endif

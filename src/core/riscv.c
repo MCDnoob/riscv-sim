@@ -16,7 +16,7 @@ void riscv_set_flash(riscv_t *core, mem_t *flash)
 
 void riscv_load_bin(riscv_t *core, const char *file_name)
 {
-    FILE *file = fopen(file_name, "rb");
+    FILE *file = fopen(file_name, "rb"); // rb二进制方式读取文件
     if (file == NULL)
     {
         fprintf(stderr, "open file error %s, %d", __FILE__, __LINE__);
@@ -53,4 +53,26 @@ riscv_word_t riscv_mem_read(riscv_t *core, riscv_word_t addr, uint8_t *val, int 
 
 void riscv_continue(riscv_t *core, int forever)
 {
+    // 1. 取指——从flash中取指
+    do
+    {
+        riscv_word_t *mem = (riscv_word_t *)core->flash->mem;
+        if ((core->pc >= core->flash->dev.end) || (core->pc < core->flash->dev.base))
+        {
+            return;
+        }
+        // 因为是32位，所以要除以4，得到字节序号位置
+        core->instr.raw = mem[(core->pc - core->flash->dev.base) >> 2];
+
+        // 2. 译码
+        // 3. 执行
+        switch (core->instr.opcode)
+        {
+        case OPCODE_EBREAK:
+            return;
+        default:
+            core->pc += sizeof(riscv_word_t);
+            break;
+        }
+    } while (forever);
 }

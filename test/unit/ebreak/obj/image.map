@@ -15,19 +15,19 @@ RAM              0x0000000020000000 0x0000000000008000 xrw
 Linker script and memory map
 
 LOAD ./Startup/startup_ch32v20x_D8.o
-LOAD d:/program/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0\libgcc.a
-LOAD d:/program/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib\libg_nano.a
-LOAD d:/program/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib\libc_nano.a
-LOAD d:/program/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0\libgcc.a
+LOAD d:/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0\libgcc.a
+LOAD d:/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib\libg_nano.a
+LOAD d:/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib\libc_nano.a
+LOAD d:/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0\libgcc.a
 START GROUP
-LOAD d:/program/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0\libgcc.a
-LOAD d:/program/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib\libc_nano.a
-LOAD d:/program/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib\libnosys.a
+LOAD d:/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0\libgcc.a
+LOAD d:/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib\libc_nano.a
+LOAD d:/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib\libnosys.a
 END GROUP
 START GROUP
-LOAD d:/program/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0\libgcc.a
-LOAD d:/program/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib\libc_nano.a
-LOAD d:/program/mounriver/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib\libnosys.a
+LOAD d:/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0\libgcc.a
+LOAD d:/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib\libc_nano.a
+LOAD d:/mounriver_studio/toolchain/risc-v embedded gcc/bin/../lib/gcc/riscv-none-embed/8.2.0/../../../../riscv-none-embed/lib\libnosys.a
 END GROUP
                 0x0000000000000800                __stack_size = 0x800
                 [!provide]                        PROVIDE (_stack_size = __stack_size)
@@ -224,8 +224,8 @@ OUTPUT(image.elf elf32-littleriscv)
  .debug_aranges
                 0x0000000000000000       0x30 ./Startup/startup_ch32v20x_D8.o
 
-.debug_str      0x0000000000000000       0x6d
- .debug_str     0x0000000000000000       0x6d ./Startup/startup_ch32v20x_D8.o
+.debug_str      0x0000000000000000       0x4f
+ .debug_str     0x0000000000000000       0x4f ./Startup/startup_ch32v20x_D8.o
 
 .debug_ranges   0x0000000000000000       0x28
  .debug_ranges  0x0000000000000000       0x28 ./Startup/startup_ch32v20x_D8.o

@@ -9,7 +9,7 @@
 typedef struct _mem_t
 {
     device_t dev;
-    uint8_t *mem;
+    uint8_t *mem; // 具体的内存存储指针
 } mem_t;
 
 mem_t *mem_create(const char *name, riscv_word_t attr, riscv_word_t base,
